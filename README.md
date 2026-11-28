@@ -66,7 +66,7 @@ badges.
 | version | what it holds | where it stands |
 |---|---|---|
 | **1.0.0** | the absorber publishes each listed unit from your own machine: the public repository as its own ledger, the work guard, the release tag, a failed run told in one issue, PyPI uploads | reached |
-| **2.0.0** | every README written whole from its template and its design, with live badges and a roadmap, the daily refresh job retired, and the install list's own README written from the index template | next |
+| **2.0.0** | every README written whole from its template and its design, with live badges and a roadmap, the daily refresh job retired, and the install list's own README written from the index template | reached |
 | **2.1.0** | releases with notes; the version raised with each publish; the import refusal; a public repository's own release; the nested packages uploaded after each mirror; the switch file; units added and removed by function; every GitHub workflow of its own retired | next |
 | **3.0.0** | the install list generated from the author's tome; the reviewer running on your own machine; the switch file's app and SDK forms; a video in every README | next |
 
