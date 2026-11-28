@@ -1,40 +1,79 @@
+<p align="center"><img src="assets/banner.svg" alt="SANCREV Marketplace" width="100%"></p>
+
 # SANCREV Marketplace
 
-<!-- SCALABLE-PUBLISHING:AUTOGEN START (managed block — do not edit between these markers) -->
+![Licence](https://img.shields.io/github/license/sancovp/sancrev-marketplace) ![Version](https://img.shields.io/github/v/tag/sancovp/sancrev-marketplace?sort=semver&label=version) ![Stars](https://img.shields.io/github/stars/sancovp/sancrev-marketplace?style=social) ![Last commit](https://img.shields.io/github/last-commit/sancovp/sancrev-marketplace)
 
-![Stars](https://img.shields.io/github/stars/sancovp/sancrev-marketplace.svg?style=social) ![Updated](https://img.shields.io/badge/updated-2026_11_12-lightgrey.svg)
+The SANCREV plugin list: one Claude Code marketplace that points at the public repository of every plugin published
+from the SANCREV monorepo, and of the plugins published from repositories of their own beside it.
 
-⭐ 0 stars • 🕑 Updated 2026-11-12
+## Quick links
 
-📦 Auto-published from the monorepo • [CHANGELOG](./CHANGELOG.md) • [sancovp/sancrev-marketplace](https://github.com/sancovp/sancrev-marketplace)
+[Docs](https://sancovp.github.io/aisaac/)
 
-<!-- SCALABLE-PUBLISHING:AUTOGEN END -->
+## The problem it solves
 
-The Claude Code **plugin catalog** for the SANCREV / GNOSYS ecosystem.
-
-This is a **thin reference catalog** (tier 3 of the [scalable-publishing](https://sancovp.github.io/aisaac/) topology): it holds **one** `.claude-plugin/marketplace.json` that **points at each plugin's own public repo** (tier 2). It does **not** house any plugin's code — plugins are projected into their own repos from the private dev monorepo by the publishing pipeline, and this catalog just references them.
+Every plugin lives in a repository of its own, so without one list a person would have to find each repository and add
+each one by hand. One list added to Claude Code makes every plugin on it installable by name.
 
 ## Install
 
-```bash
-claude plugin marketplace add sancovp/sancrev-marketplace
-claude plugin install doc-mirror@sancrev-marketplace
-claude plugin install promptworld@sancrev-marketplace
 ```
-
-> Plugins activate on the next Claude Code **restart**.
+/plugin marketplace add sancovp/sancrev-marketplace
+```
 
 ## Plugins
 
-| Plugin | What it is | Repo |
+### [chaincompiler](https://github.com/sancovp/chaincompiler)
+
+ChainCompiler — a compiler-compiler for cognition: invent a notation from examples, gate text against it so the model cannot malform it, compile it into a loadable skill, compose and organize those skills, and build agents from them. Its Python comes from PyPI through uv, pinned to the plugin's release: uv is its one prerequisite. Installs from Claude Code.
+
+![Licence](https://img.shields.io/github/license/sancovp/chaincompiler) ![Version](https://img.shields.io/github/v/tag/sancovp/chaincompiler?sort=semver&label=version) ![Stars](https://img.shields.io/github/stars/sancovp/chaincompiler?style=social) ![Last commit](https://img.shields.io/github/last-commit/sancovp/chaincompiler)
+
+### [doc-mirror](https://github.com/sancovp/doc-mirror)
+
+doc-mirror — a Claude Code plugin that keeps a 1:1 documentation mirror of any codebase (impl doc(m) grounded in real code structure + a vision(m) backlog), driven by a journal/cursor state machine with CLI-only managed files. Installs from Claude Code.
+
+![Licence](https://img.shields.io/github/license/sancovp/doc-mirror) ![Version](https://img.shields.io/github/v/tag/sancovp/doc-mirror?sort=semver&label=version) ![Stars](https://img.shields.io/github/stars/sancovp/doc-mirror?style=social) ![Last commit](https://img.shields.io/github/last-commit/sancovp/doc-mirror)
+
+### [host-aios](https://github.com/sancovp/host-aios)
+
+The host AIOS for Claude Code: a configuration Claude takes on by reading it, so every session works the same way, every project gets its design, board, architecture map and notes, and every folder an agent makes is started as a project of its own. Its install skill lays the AIOS out in a folder of its own; its repository's own list also carries the mod that adds its boot instructions and rules. Published from its own repository, outside this manifest.
+
+![Licence](https://img.shields.io/github/license/sancovp/host-aios) ![Version](https://img.shields.io/github/v/tag/sancovp/host-aios?sort=semver&label=version) ![Stars](https://img.shields.io/github/stars/sancovp/host-aios?style=social) ![Last commit](https://img.shields.io/github/last-commit/sancovp/host-aios)
+
+### [promptworld](https://github.com/sancovp/promptworld)
+
+PromptWorld — the meta-compiler *World: a WrightMaster CEO + specialist *Wrights compile/compose/publish prompt systems via the nomicon. Installs from Claude Code.
+
+![Licence](https://img.shields.io/github/license/sancovp/promptworld) ![Version](https://img.shields.io/github/v/tag/sancovp/promptworld?sort=semver&label=version) ![Stars](https://img.shields.io/github/stars/sancovp/promptworld?style=social) ![Last commit](https://img.shields.io/github/last-commit/sancovp/promptworld)
+
+### [skilltree](https://github.com/sancovp/skilltree)
+
+skilltree — coordinate-addressed progressive disclosure for agent skills: turn a flat .claude/skills folder into a walkable tree (path = coordinate, depth = gate, Read = edge) so the model loads one layer and walks instead of loading the pile. CLI: discover / cohere / emit / unemit / map / search / fold / project / validate / watch (PyPI: agent-skilltree — Claude installs it itself). Installs from Claude Code.
+
+![Licence](https://img.shields.io/github/license/sancovp/skilltree) ![Version](https://img.shields.io/pypi/v/agent-skilltree) ![Stars](https://img.shields.io/github/stars/sancovp/skilltree?style=social) ![Last commit](https://img.shields.io/github/last-commit/sancovp/skilltree)
+
+## How it works
+
+The list is rendered from the monorepo's publish list every time that list changes, and published here by the same
+pipeline that publishes the plugins: it holds no plugin's code, only a pointer to each plugin's own repository, so
+adding a plugin is one entry in the publish list. Each plugin's card shows its latest version and activity as live
+badges.
+
+## Roadmap
+
+| version | what it holds | where it stands |
 |---|---|---|
-| **doc-mirror** | A 1:1 documentation mirror of any codebase, maintained by an invariant state machine (per-module impl `doc(m)` grounded in real code structure + a `vision(m)` backlog, CLI-only managed files, no random documents). | [sancovp/doc-mirror](https://github.com/sancovp/doc-mirror) |
-| **promptworld** | The meta-compiler *World: an Engineer-CEO + PromptGym specialist agents that compile / compose / publish prompt systems through the nomicon, with a one-command docker deploy wizard. | [sancovp/promptworld](https://github.com/sancovp/promptworld) |
+| **1.0.0** | the absorber publishes each listed unit from your own machine: the public repository as its own ledger, the work guard, the release tag, a failed run told in one issue, PyPI uploads | reached |
+| **2.0.0** | every README written whole from its template and its design, with live badges and a roadmap, the daily refresh job retired, and the install list's own README written from the index template | next |
+| **2.1.0** | releases with notes; the version raised with each publish; the import refusal; a public repository's own release; the nested packages uploaded after each mirror; the switch file; units added and removed by function; every GitHub workflow of its own retired | next |
+| **3.0.0** | the install list generated from the author's tome; the reviewer running on your own machine; the switch file's app and SDK forms; a video in every README | next |
 
-## Docs
+## Changelog
 
-Full documentation, blogs, and the ecosystem map: **https://sancovp.github.io/aisaac/**
+Every publish is recorded in [CHANGELOG.md](./CHANGELOG.md).
 
----
+## Licence
 
-*Adding a plugin = one entry in `.claude-plugin/marketplace.json` pointing at the plugin's own public repo. Never a code monorepo; never a one-off marketplace per plugin.*
+GNOSYS Personal Builder License (GPBL) v1.0 — see [LICENSE](./LICENSE).
