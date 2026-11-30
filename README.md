@@ -42,6 +42,12 @@ The host AIOS for Claude Code: a configuration Claude takes on by reading it, so
 
 ![Licence](https://img.shields.io/github/license/sancovp/host-aios) ![Version](https://img.shields.io/github/v/tag/sancovp/host-aios?sort=semver&label=version) ![Stars](https://img.shields.io/github/stars/sancovp/host-aios?style=social) ![Last commit](https://img.shields.io/github/last-commit/sancovp/host-aios)
 
+### [paia-base-kit](https://github.com/sancovp/paia-base-kit)
+
+paia-base-kit — the base skill package for Claude Code: two skills, each the root of a tree. understand-something says what a Claude Code part is (the instruction file, skills, hooks, tool servers, slash commands, subagents, plugins, teams, and the systems built from them); compile-something gives the exact steps to make one. Needs nothing but Claude Code. Installs from Claude Code.
+
+![Licence](https://img.shields.io/github/license/sancovp/paia-base-kit) ![Version](https://img.shields.io/github/v/tag/sancovp/paia-base-kit?sort=semver&label=version) ![Stars](https://img.shields.io/github/stars/sancovp/paia-base-kit?style=social) ![Last commit](https://img.shields.io/github/last-commit/sancovp/paia-base-kit)
+
 ### [promptworld](https://github.com/sancovp/promptworld)
 
 PromptWorld — the meta-compiler *World: a WrightMaster CEO + specialist *Wrights compile/compose/publish prompt systems via the nomicon. Installs from Claude Code.

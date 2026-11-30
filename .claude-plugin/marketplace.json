@@ -56,6 +56,18 @@
       }
     },
     {
+      "name": "paia-base-kit",
+      "description": "paia-base-kit — the base skill package for Claude Code: two skills, each the root of a tree. understand-something says what a Claude Code part is (the instruction file, skills, hooks, tool servers, slash commands, subagents, plugins, teams, and the systems built from them); compile-something gives the exact steps to make one. Needs nothing but Claude Code. Installs from Claude Code.",
+      "author": {
+        "name": "Isaac Rubin"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/sancovp/paia-base-kit.git"
+      }
+    },
+    {
       "name": "host-aios",
       "description": "The host AIOS for Claude Code: a configuration Claude takes on by reading it, so every session works the same way, every project gets its design, board, architecture map and notes, and every folder an agent makes is started as a project of its own. Its install skill lays the AIOS out in a folder of its own; its repository's own list also carries the mod that adds its boot instructions and rules. Published from its own repository, outside this manifest.",
       "author": {
