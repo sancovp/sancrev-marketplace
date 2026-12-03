@@ -2,6 +2,10 @@
 
 All notable publishes of this repo. Auto-maintained on publish.
 
+## d643fa3625 — 2026-12-03
+
+- Published from monorepo.
+
 ## bc5327aae6 — 2026-12-03
 
 - Published from monorepo.
