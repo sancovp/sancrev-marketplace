@@ -74,7 +74,7 @@ badges.
 | **1.0.0** | the absorber publishes each listed unit from your own machine: the public repository as its own ledger, the work guard, the release tag, a failed run told in one issue, PyPI uploads | reached |
 | **2.0.0** | the README generator: a README written whole from its template and its design, with live badges and a roadmap, for the install list, the first unit whose entry names its template; the daily refresh job retired | reached |
 | **2.0.1** | a plugin's publish tagged in the form Claude Code reads, so a plugin that names another of ours with a version range installs | reached |
-| **2.0.2** | a plugin's root published with no `CLAUDE.md`: the folder keeps the one its sessions read, and the plugin installed from its public repository carries none | next |
+| **2.0.2** | a plugin's root published with no `CLAUDE.md`: the folder keeps the one its sessions read, and the plugin installed from its public repository carries none | reached |
 | **2.1.0** | releases with notes; the version raised with each publish; the import refusal; a public repository's own release; the nested packages uploaded after each mirror; the switch file; units added and removed by function; the manifest's CartON mirror carrying each unit's README settings; every GitHub workflow of its own retired | next |
 | **3.0.0** | the install list generated from the author's tome; the reviewer running on your own machine; the switch file's app and SDK forms; a video in every README | next |
 
