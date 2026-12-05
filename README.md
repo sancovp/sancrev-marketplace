@@ -77,7 +77,7 @@ badges.
 | **2.0.2** | a plugin's root published with no `CLAUDE.md`: the folder keeps the one its sessions read, and the plugin installed from its public repository carries none | reached |
 | **2.0.3** | the GitHub and PyPI system only: the manual system (`manualcore/`, its seven skills and its rule) leaves for SkillTome, whose person's side of a volume it is; the monorepo's rule on this pipeline describes it as it is, output only; the design's statements of when the absorber uploads to PyPI agree; the dry run of a release taken on a tip with the default branch merged in; the state the design's fenced passages hold written as rows of the board, each fence left until everything its passage describes is built | reached |
 | **2.1.0** | releases with notes; the version raised with each publish; the import refusal; a public repository's own release; the nested packages uploaded after each mirror; the switch file; units added and removed by function; the manifest's CartON mirror carrying each unit's README settings; every GitHub workflow of its own retired | next |
-| **3.0.0** | the install list generated from the author's tome; the reviewer running on your own machine; the switch file's app and SDK forms; a video in every README | next |
+| **3.0.0** | the install list generated from the author's tome; the tome's own repository, a submodule per unit; the reviewer running on your own machine; the switch file's app and SDK forms; a video in every README | next |
 
 ## Changelog
 
