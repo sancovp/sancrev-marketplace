@@ -38,7 +38,13 @@ doc-mirror — a Claude Code plugin that keeps a 1:1 documentation mirror of any
 
 ### [host-aios](https://github.com/sancovp/host-aios)
 
-The host AIOS for Claude Code: a configuration Claude takes on by reading it, so every session works the same way, every project gets its design, board, architecture map and notes, and every folder an agent makes is started as a project of its own. Its install skill lays the AIOS out in a folder of its own; its repository's own list also carries the mod that adds its boot instructions and rules. Published from its own repository, outside this manifest.
+The host AIOS for Claude Code: a configuration Claude takes on by reading it, so every session works the same way, every project gets its design, board, architecture map and notes, and every folder an agent makes is started as a project of its own. Its install skill lays the AIOS out in a folder of its own; the mod that adds its boot instructions and rules, host-aios-mod, is installed with it. Published from its own repository, outside this manifest.
+
+![Licence](https://img.shields.io/github/license/sancovp/host-aios) ![Version](https://img.shields.io/github/v/tag/sancovp/host-aios?sort=semver&label=version) ![Stars](https://img.shields.io/github/stars/sancovp/host-aios?style=social) ![Last commit](https://img.shields.io/github/last-commit/sancovp/host-aios)
+
+### [host-aios-mod](https://github.com/sancovp/host-aios)
+
+The host AIOS's boot instructions and rules, given to every Claude Code session, each once. The host AIOS needs it and installs it by itself. Published from the folder mod of the host AIOS's repository, outside this manifest.
 
 ![Licence](https://img.shields.io/github/license/sancovp/host-aios) ![Version](https://img.shields.io/github/v/tag/sancovp/host-aios?sort=semver&label=version) ![Stars](https://img.shields.io/github/stars/sancovp/host-aios?style=social) ![Last commit](https://img.shields.io/github/last-commit/sancovp/host-aios)
 
