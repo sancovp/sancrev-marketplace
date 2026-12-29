@@ -81,7 +81,7 @@
     },
     {
       "name": "host-aios-mod",
-      "description": "The host AIOS's boot instructions and rules, given to every Claude Code session, each once. The host AIOS needs it and installs it by itself. Published from the folder mod of the host AIOS's repository, outside this manifest.",
+      "description": "The host AIOS's boot instructions and rules, given to every Claude Code session, each once. The host AIOS needs it and installs it by itself. It also mirrors what Claude Code sends the model (the system prompt, the instruction files, every injected message and each compaction) into one YAML file per session under ~/.claude/prompt-mirror/, on your own computer. Published from the folder mod of the host AIOS's repository, outside this manifest.",
       "author": {
         "name": "Isaac Rubin"
       },
