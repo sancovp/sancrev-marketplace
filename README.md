@@ -9,7 +9,7 @@ from the SANCREV monorepo, and of the plugins published from repositories of the
 
 ## Quick links
 
-[Docs](https://sancovp.github.io/aisaac/)
+[Issues](https://github.com/sancovp/sancrev-marketplace/issues)
 
 ## The problem it solves
 
@@ -50,7 +50,7 @@ paia-base-kit — the base skill package for Claude Code: two skills, each the r
 
 ### [promptworld](https://github.com/sancovp/promptworld)
 
-PromptWorld — the meta-compiler *World: a WrightMaster CEO + specialist *Wrights compile/compose/publish prompt systems via the nomicon. Installs from Claude Code.
+PromptWorld — a workshop of agents that make the parts of Claude Code systems, over your own SkillTome: one lead, a wizard for each craft, one web page. Installs from Claude Code.
 
 ![Licence](https://img.shields.io/github/license/sancovp/promptworld) ![Version](https://img.shields.io/github/v/tag/sancovp/promptworld?sort=semver&label=version) ![Stars](https://img.shields.io/github/stars/sancovp/promptworld?style=social) ![Last commit](https://img.shields.io/github/last-commit/sancovp/promptworld)
 
@@ -76,9 +76,24 @@ badges.
 | **2.0.1** | a plugin's publish tagged in the form Claude Code reads, so a plugin that names another of ours with a version range installs | reached |
 | **2.0.2** | a plugin's root published with no `CLAUDE.md`: the folder keeps the one its sessions read, and the plugin installed from its public repository carries none | reached |
 | **2.0.3** | the GitHub and PyPI system only: the manual system (`manualcore/`, its seven skills and its rule) leaves for SkillTome, whose person's side of a volume it is; the monorepo's rule on this pipeline describes it as it is, output only; the design's statements of when the absorber uploads to PyPI agree; the dry run of a release taken on a tip with the default branch merged in; the state the design's fenced passages hold written as rows of the board, each fence left until everything its passage describes is built | reached |
-| **2.0.4** | a package's README names its pictures and files by their whole addresses, so it reads whole on its registry's page as well as on its repository's | next |
-| **2.0.5** | a unit every publish of which is a release is changed by its own folder alone: its design, its board, the template library and the generator, which its README is written from at its next release, are no change to it | next |
-| **2.1.0** | releases with notes; the version raised with each publish; the import refusal; a public repository's own release; the nested packages uploaded after each mirror; the switch file; units added and removed by function; the manifest's CartON mirror carrying each unit's README settings; every GitHub workflow of its own retired | next |
+| **2.0.4** | a package's README names its pictures and files by their whole addresses, so it reads whole on its registry's page as well as on its repository's | reached |
+| **2.0.5** | a unit every publish of which is a release is changed by its own folder alone: its design, its board, the template library and the generator, which its README is written from at its next release, are no change to it | reached |
+| **2.0.6** | a README's roadmap read from a project's board whether its rows are named by ids or marked, so a project whose board moves to ids keeps the README it publishes | reached |
+| **2.0.7** | publishing switched on and off in one place that every trigger obeys; the publisher's own checkout locked in git, so a session clearing worktrees is refused and told why; a read of GitHub that fails never taken for a repository that is not there | reached |
+| **2.0.8** | a plugin's repository holds the whole project it is, its root `CLAUDE.md` among it; a package on its registry carries no private history; a public repository whose files cannot be fetched is never read as one that holds none; the one switch obeyed by a run already going, from every checkout and by the publish script called alone; every run made by the default branch's own code; the publisher's checkout made again by one command | reached |
+| **2.1.0** | a release with notes at each version's tag; code that imports a hosted-only package refused; a public repository's own release left to it; the packages inside a unit's folder uploaded after its mirror; a folder of a project's workspace published when it is named on purpose; the switch never read as on while a run brings the checkout forward; whatever cannot be read a refusal, at every script that reaches the public; a unit added, removed, or a new index made by one command; the manifest's mirror in CartON holding every field | reached |
+| **2.1.1** | work that stands only in a public repository never published over, until it is brought home and the entry says so | reached |
+| **2.1.2** | a repository's job folder joined to the calendar with the key the calendar's app asks of whoever has it run a program | reached |
+| **2.1.3** | every refusal made whole: code only the hosted product runs refused in a notebook as in a program; a publish that reaches only the unit's own repository, from merged code alone; a package uploaded only from a folder seen to be public already; every project's workspace left out, however deep; a folder holding a unit held back never published with it; a held unit always saying why, and whether people can get it today; a thing marked private held; one program binding the author's tome | reached |
+| **2.1.4** | the switch file: one file beside each thing made, saying which of its forms are made and where each goes, gathered into the publish list, and each switch the user's stack cannot make told with what it lacks; the publish list's mirror reaching CartON through CartON's own client; the desktop shell's four workflows gone from the monorepo | reached |
+| **2.1.5** | one named unit published alone, from one named commit, while every other stays as it is | reached |
+| **2.1.6** | one yes, one act: a yes used once, for the commit its question names, and read where no setting leads it elsewhere | reached |
+| **2.1.7** | a hold has a kind: one that awaits its owner's yes is opened by that yes for one release, and every other refuses it | reached |
+| **2.1.9** | what stays home: one list of the kinds of file and the shapes of key that never go out, refused before anything is copied | reached |
+| **2.1.10** | a name of ours is asked for only where it is ours: no unit goes out that would install somebody else's package under it | reached |
+| **2.1.11** | two ways past the list closed: what a file holds is always asked, and a name under what stays home has to be there | reached |
+| **2.1.12** | what a plugin starts by itself is looked up too, and links, packed files and the made README are read | reached |
+| **2.2.0** | the version raised with each publish; every GitHub workflow of its own retired | next |
 | **3.0.0** | the install list generated from the author's tome; the tome's own repository, a submodule per unit; the reviewer running on your own machine; the switch file's app and SDK forms; a video in every README | next |
 
 ## Changelog

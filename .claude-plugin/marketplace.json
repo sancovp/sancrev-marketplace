@@ -8,20 +8,8 @@
   },
   "plugins": [
     {
-      "name": "doc-mirror",
-      "description": "doc-mirror — a Claude Code plugin that keeps a 1:1 documentation mirror of any codebase (impl doc(m) grounded in real code structure + a vision(m) backlog), driven by a journal/cursor state machine with CLI-only managed files. Installs from Claude Code.",
-      "author": {
-        "name": "Isaac Rubin"
-      },
-      "category": "productivity",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/sancovp/doc-mirror.git"
-      }
-    },
-    {
       "name": "promptworld",
-      "description": "PromptWorld — the meta-compiler *World: a WrightMaster CEO + specialist *Wrights compile/compose/publish prompt systems via the nomicon. Installs from Claude Code.",
+      "description": "PromptWorld — a workshop of agents that make the parts of Claude Code systems, over your own SkillTome: one lead, a wizard for each craft, one web page. Installs from Claude Code.",
       "author": {
         "name": "Isaac Rubin"
       },
@@ -44,6 +32,18 @@
       }
     },
     {
+      "name": "paia-base-kit",
+      "description": "paia-base-kit — the base skill package for Claude Code: two skills, each the root of a tree. understand-something says what a Claude Code part is (the instruction file, skills, hooks, tool servers, slash commands, subagents, plugins, teams, and the systems built from them); compile-something gives the exact steps to make one. Needs nothing but Claude Code. Installs from Claude Code.",
+      "author": {
+        "name": "Isaac Rubin"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/sancovp/paia-base-kit.git"
+      }
+    },
+    {
       "name": "skilltree",
       "description": "skilltree — coordinate-addressed progressive disclosure for agent skills: turn a flat .claude/skills folder into a walkable tree (path = coordinate, depth = gate, Read = edge) so the model loads one layer and walks instead of loading the pile. CLI: discover / cohere / emit / unemit / map / search / fold / project / validate / watch (PyPI: agent-skilltree — Claude installs it itself). Installs from Claude Code.",
       "author": {
@@ -56,15 +56,15 @@
       }
     },
     {
-      "name": "paia-base-kit",
-      "description": "paia-base-kit — the base skill package for Claude Code: two skills, each the root of a tree. understand-something says what a Claude Code part is (the instruction file, skills, hooks, tool servers, slash commands, subagents, plugins, teams, and the systems built from them); compile-something gives the exact steps to make one. Needs nothing but Claude Code. Installs from Claude Code.",
+      "name": "doc-mirror",
+      "description": "doc-mirror — a Claude Code plugin that keeps a 1:1 documentation mirror of any codebase (impl doc(m) grounded in real code structure + a vision(m) backlog), driven by a journal/cursor state machine with CLI-only managed files. Installs from Claude Code.",
       "author": {
         "name": "Isaac Rubin"
       },
       "category": "productivity",
       "source": {
         "source": "url",
-        "url": "https://github.com/sancovp/paia-base-kit.git"
+        "url": "https://github.com/sancovp/doc-mirror.git"
       }
     },
     {
